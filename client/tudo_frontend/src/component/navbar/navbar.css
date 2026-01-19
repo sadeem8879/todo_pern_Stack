@@ -1,0 +1,18 @@
+.navbar-color:hover{
+    color: burlywood !important ;
+}
+.btn-1{
+    background-color: burlywood;
+    color: white;
+    
+}
+.btn-1:hover{
+    border: 1px solid burlywood;
+}
+
+.user-img {
+    background-color: transparent; /* Ensure no background */
+    border-radius: 50%;
+    /* width: 100px; Set appropriate size */
+    /* height: 100px; Set appropriate size */
+  }
